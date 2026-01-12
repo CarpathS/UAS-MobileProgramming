@@ -1,3 +1,3 @@
 # sleepy_pandas
 
-A new Flutter project.
+dont forget install requirement py library to start local server
